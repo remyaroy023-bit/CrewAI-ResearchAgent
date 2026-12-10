@@ -3,7 +3,7 @@ import streamlit as st
 import requests
 import uuid
 
-API_URL = "http://127.0.0.1:8001/research-topic/"
+API_URL = "https://crewai-researchagent.onrender.com/"
 
 st.set_page_config(page_title="AI Research Agent")
 st.title("AI Research Agent")
