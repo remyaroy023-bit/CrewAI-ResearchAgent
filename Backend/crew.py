@@ -1,6 +1,6 @@
 from crewai import Crew, Process
 from Backend.agents import create_agents
-from tasks import create_tasks
+from Backend.tasks import create_tasks
 
 def run_research(topic):
 
